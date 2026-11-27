@@ -1,3 +1,47 @@
 <resources>
     <string name="app_name">Lab4</string>
+    <string name="start_task1">Завдання 1: Меню</string>
+    <string name="start_task2">Завдання 2: Всього по три</string>
+    <string name="menu_new_game">New game</string>
+    <string name="menu_continue">Continue</string>
+    <string name="menu_options">Options</string>
+    <string name="menu_about">About</string>
+    <string name="menu_clicked">Натиснуто: %1$s</string>
+    <string name="back">Назад</string>
+
+    <string name="main_title">Всього по три</string>
+    <string name="section_images">Зображення</string>
+    <string name="section_jokes">Анекдоти</string>
+    <string name="section_signs">Прикмети</string>
+    <string name="section_quotes">Цитати</string>
+    <string name="section_sea">Зображення моря</string>
+    <string name="section_emotions">Зображення емоцій</string>
+    <string name="section_about">Про автора</string>
+
+    <string name="image1">Будиночок</string>
+    <string name="image2">Дерево</string>
+    <string name="image3">Сонце над полем</string>
+
+    <string name="sea1">Морський день</string>
+    <string name="sea2">Захід сонця</string>
+    <string name="sea3">Нічне море</string>
+
+    <string name="joke1">— Лікарю, я забуваю все, що мені кажуть!\n— І давно це з вами?\n— Що саме?</string>
+    <string name="joke2">Студент приходить на іспит і каже:\n— Я вчив усю ніч!\n— І що ви запам\'ятали?\n— Що ніч дуже коротка.</string>
+    <string name="joke3">— Чому програмісти плутають Хеловін і Різдво?\n— Тому що Oct 31 == Dec 25.</string>
+
+    <string name="sign1">Чорний кіт перебіг дорогу — до неприємностей.</string>
+    <string name="sign2">Розсипати сіль — до сварки.</string>
+    <string name="sign3">Знайти підкову — на щастя.</string>
+
+    <string name="quote1">«Навчання без роздумів марне, роздуми без навчання небезпечні.» — Конфуцій</string>
+    <string name="quote2">«Єдиний спосіб робити чудову роботу — любити те, що ти робиш.» — Стів Джобс</string>
+    <string name="quote3">«Той, хто хоче, шукає можливості. Той, хто не хоче, шукає причини.» — Сократ</string>
+
+    <string name="emotion1">Радість</string>
+    <string name="emotion2">Смуток</string>
+    <string name="emotion3">Злість</string>
+
+    <string name="about_name">Максим Лапіка</string>
+    <string name="about_text">Студент, вивчає розробку мобільних додатків під Android. Цей додаток зроблено в межах лабораторної роботи № 4 про ресурси та стилі.</string>
 </resources>
