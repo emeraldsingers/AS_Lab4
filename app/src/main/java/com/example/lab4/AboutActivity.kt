@@ -49,12 +49,7 @@ fun AboutScreen(onBack: () -> Unit) {
             .padding(16.dp)
     ) {
         Spacer(Modifier.height(24.dp))
-        Text(
-            text = stringResource(R.string.section_about),
-            fontSize = 28.sp,
-            fontWeight = FontWeight.Bold,
-            color = colorResource(R.color.accent)
-        )
+        Text(text = stringResource(R.string.section_about), style = titleStyle())
         Spacer(Modifier.height(16.dp))
         Column(
             modifier = Modifier
