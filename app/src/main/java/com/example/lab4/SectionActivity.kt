@@ -22,11 +22,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.lab4.ui.theme.Lab4Theme
@@ -50,7 +50,6 @@ fun SectionScreen(section: Int, onBack: () -> Unit) {
     var texts = listOf<String>()
     var images = listOf<Int>()
     var captions = listOf<String>()
-    var emojis = listOf<String>()
 
     if (section == 0) {
         title = stringResource(R.string.section_images)
@@ -71,7 +70,7 @@ fun SectionScreen(section: Int, onBack: () -> Unit) {
         captions = listOf(stringResource(R.string.sea1), stringResource(R.string.sea2), stringResource(R.string.sea3))
     } else {
         title = stringResource(R.string.section_emotions)
-        emojis = listOf("😀", "😢", "😡")
+        images = listOf(R.drawable.emotion1, R.drawable.emotion2, R.drawable.emotion3)
         captions = listOf(stringResource(R.string.emotion1), stringResource(R.string.emotion2), stringResource(R.string.emotion3))
     }
 
@@ -116,24 +115,10 @@ fun SectionScreen(section: Int, onBack: () -> Unit) {
                 Image(
                     painter = painterResource(images[i]),
                     contentDescription = captions[i],
-                    modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp))
+                    modifier = Modifier.fillMaxWidth().height(220.dp).clip(RoundedCornerShape(8.dp)),
+                    contentScale = ContentScale.Crop
                 )
                 Spacer(Modifier.height(8.dp))
-                Text(text = captions[i], fontSize = 16.sp)
-            }
-            Spacer(Modifier.height(12.dp))
-        }
-
-        for (i in emojis.indices) {
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(colorResource(R.color.card_bg))
-                    .padding(16.dp),
-                horizontalAlignment = Alignment.CenterHorizontally
-            ) {
-                Text(text = emojis[i], fontSize = 64.sp, textAlign = TextAlign.Center)
                 Text(text = captions[i], fontSize = 16.sp)
             }
             Spacer(Modifier.height(12.dp))
