@@ -59,17 +59,22 @@ fun Task1Screen() {
 }
 
 @Composable
+fun menuStyle(): TextStyle {
+    return TextStyle(
+        fontSize = dimensionResource(R.dimen.menu_text_size).value.sp,
+        fontWeight = FontWeight.Bold,
+        color = colorResource(R.color.white),
+        textAlign = TextAlign.Center
+    )
+}
+
+@Composable
 fun MenuItem(text: String) {
     val context = LocalContext.current
     val message = stringResource(R.string.menu_clicked, text)
     Text(
         text = text,
-        style = TextStyle(
-            fontSize = dimensionResource(R.dimen.menu_text_size).value.sp,
-            fontWeight = FontWeight.Bold,
-            color = colorResource(R.color.white),
-            textAlign = TextAlign.Center
-        ),
+        style = menuStyle(),
         modifier = Modifier
             .fillMaxWidth()
             .clickable { Toast.makeText(context, message, Toast.LENGTH_SHORT).show() }
