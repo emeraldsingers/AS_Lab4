@@ -26,6 +26,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -42,6 +43,15 @@ class SectionActivity : ComponentActivity() {
             }
         }
     }
+}
+
+@Composable
+fun titleStyle(): TextStyle {
+    return TextStyle(
+        fontSize = 28.sp,
+        fontWeight = FontWeight.Bold,
+        color = colorResource(R.color.accent)
+    )
 }
 
 @Composable
@@ -82,12 +92,7 @@ fun SectionScreen(section: Int, onBack: () -> Unit) {
             .padding(16.dp)
     ) {
         Spacer(Modifier.height(24.dp))
-        Text(
-            text = title,
-            fontSize = 28.sp,
-            fontWeight = FontWeight.Bold,
-            color = colorResource(R.color.accent)
-        )
+        Text(text = title, style = titleStyle())
         Spacer(Modifier.height(16.dp))
 
         for (text in texts) {
